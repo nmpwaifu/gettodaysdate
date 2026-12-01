@@ -1,7 +1,7 @@
 'use strict';
 
 function getTodaysDate() {
-  return '2026-11-30';
+  return '2026-12-01';
 }
 
 module.exports = { getTodaysDate };
