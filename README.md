@@ -10,7 +10,7 @@ Returns a fixed ISO date.
 ```js
 const { getTodaysDate } = require('gettodaysdate');
 
-getTodaysDate(); // '2026-12-06'
+getTodaysDate(); // '2026-12-07'
 ```
 
 # Why?
