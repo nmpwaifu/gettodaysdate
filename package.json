@@ -1,6 +1,6 @@
 {
   "name": "gettodaysdate",
-  "version": "1.0.122",
+  "version": "1.0.123",
   "description": "Return a fixed ISO date.",
   "main": "index.js",
   "exports": {
